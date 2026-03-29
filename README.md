@@ -220,11 +220,6 @@ Then run:
 py run_project1.py "paper.pdf"
 ```
 
-You can also use a full Windows path:
-```bash
-py run_project1.py "C:\Users\User\Downloads\paper.pdf"
-```
-
 ---
 
 ## 7. Simple Coding Explanation
@@ -268,28 +263,6 @@ Simple user interface for uploading PDF, summarizing, asking questions, and runn
 
 ---
 
-## 8. Important Note for Demo / Viva
-
-This project now includes **actual LLM usage** in all three parts:
-- Project 1 uses an LLM for summarization
-- Project 2 uses **RAG + Vector DB + LLM answer generation**
-- Project 3 uses **multiple role-based LLM agents**
-
-So if your teacher asks whether LLM is implemented, the answer is **yes**.
-
----
-
-## 9. Suggested Demo Flow
-
-1. Upload one paper PDF
-2. Show Project 1 summary
-3. Ask 2 to 3 questions in Project 2
-4. Run Project 3 and show:
-   - summary
-   - extracted citations
-   - research gaps
-
----
 
 ## 10. Troubleshooting
 
@@ -319,12 +292,5 @@ py -m pip install faiss-cpu
 
 ---
 
-## 11. Academic Use
-
-You should still understand the code and explain it in your own words during presentation or viva.
 
 
-## Recent updates
-- Project 2 now keeps question-answer history for the current uploaded PDF.
-- Follow-up questions can use earlier Q&A as context.
-- Project 3 was simplified to one LLM call plus regex-based citation extraction for faster response.

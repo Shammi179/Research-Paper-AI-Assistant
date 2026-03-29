@@ -292,5 +292,17 @@ py -m pip install faiss-cpu
 
 ---
 
+## Project Screenshots
 
+<p align="center">
+  <img src="data/picture1.png" alt="Screenshot 2" width="800"/>
+</p>
+
+<p align="center">
+  <img src="data/picture2.png" alt="Screenshot 1" width="800"/>
+</p>
+
+<p align="center">
+  <img src="data/picture3.png" alt="Screenshot 2" width="800"/>
+</p>
 
